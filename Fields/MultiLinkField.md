@@ -1,4 +1,3 @@
-# Description
 SingleLinkField is similar to a Multilist field in that it will store a list of references to items. The main difference is however that you don't select the item from a list but you will select a item using a feature rich search modal. This enables you to easily find items even if there are thousands of items or even more.
 
 # Source Parameters
