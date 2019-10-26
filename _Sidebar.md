@@ -1,5 +1,5 @@
-  * [Setup](./Installation)
+  * [Setup](./Setup)
   * [Source Parameters](./SourceParameters)
-  * [Fields](./Usage)
+  * [Fields]
     * [SingleLinkField](./Fields/SingleLinkField)
     * [MultiLinkField](./Fields/MultiLinkField)
