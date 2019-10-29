@@ -1,5 +1,5 @@
   * [Setup](./Setup)
-  * [Search modal](./Searchmodal)
+  * [Search Dialog](./SearchDialog)
   * [Source Parameters](./SourceParameters)
   * Fields
     * [SingleLinkField](./SingleLinkField)
