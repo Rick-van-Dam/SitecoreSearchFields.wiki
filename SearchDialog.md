@@ -2,6 +2,7 @@ The SearchDialog is a dialog that is used by the search enabled fields in this r
 - Search
 - Facets
 - Bucket settings
+- Etc...
 
 This is because under the hood the same code is being executed. More info about its functionality can be found in the [sitecore documentation](https://doc.sitecore.com/users/90/sitecore-experience-platform/en/searching.html).
 
