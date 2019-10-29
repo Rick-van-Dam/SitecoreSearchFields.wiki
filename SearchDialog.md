@@ -1,0 +1,3 @@
+The SearchDialog is a dialog that is used by the search enabled fields in this repository. It can also be used separately though by calling `SitecoreSearchFields.Base.Utilities.ContentEditorUtils.ShowSearchDialog`. Currently it accepts the following parameters:
+-id: the id of the item you want to search in
+-persistenfilter: the persistent filter you want to apply. Will be combined with the persistent filter on the item itself.
