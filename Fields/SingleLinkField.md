@@ -8,9 +8,9 @@ This field supports the following actions:
 
 ## Source Parameters
 The following parameters are supported for this field:
-- id (for more info see this parameter in [Search Dialog](./SearchDialog))
-- pfilter (for more info see this parameter in [Search Dialog](./SearchDialog))
-- dfilter (for more info see this parameter in [Search Dialog](./SearchDialog))
+- id: gets mapped to the id parameter in the [Search Dialog](./SearchDialog)
+- pfilter gets mapped to the pfilter parameter in the [Search Dialog](./SearchDialog)
+- dfilter gets mapped to the dfilter parameter in the [Search Dialog](./SearchDialog)
 
 ## Example Video:
 ![singlelinkSample1](https://user-images.githubusercontent.com/19387223/66863388-30d4e380-ef93-11e9-9594-3fe0396e3017.gif)
