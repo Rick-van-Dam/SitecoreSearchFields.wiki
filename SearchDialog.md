@@ -3,9 +3,9 @@ The SearchDialog is a dialog that is used by the search enabled fields in this r
 - Facets
 - Bucket settings
 
-This is because under the hood the same code is being executed.
+This is because under the hood the same code is being executed. More info about its functionality can be found in the [sitecore documentation](https://doc.sitecore.com/users/90/sitecore-experience-platform/en/searching.html).
 
-It can also be used separately though by calling `SitecoreSearchFields.Base.Utilities.ContentEditorUtils.ShowSearchDialog`.
+Aside from being used in custom fields its also possible to open it up through code by calling `SitecoreSearchFields.Base.Utilities.ContentEditorUtils.ShowSearchDialog`.
 
 ## Parameters
 The view accepts parameters through a namevalue collection. The following parameters are supported:
