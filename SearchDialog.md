@@ -1,3 +1,3 @@
 The SearchDialog is a dialog that is used by the search enabled fields in this repository. It can also be used separately though by calling `SitecoreSearchFields.Base.Utilities.ContentEditorUtils.ShowSearchDialog`. Currently it accepts the following parameters:
--id: the id of the item you want to search in
--persistenfilter: the persistent filter you want to apply. Will be combined with the persistent filter on the item itself.
+- id: The item under which will be searched. If the item has bucket settings these will be applied to the search modal.
+- persistenfilter: The persistent filter which will be applied to the search modal. Will be appended to the persistent filter in the bucket settings if this exists.
